@@ -24,6 +24,17 @@
 <!-- spacer -->
 <img height="20px" src="https://user-images.githubusercontent.com/399657/68221862-17ceb980-ffb8-11e9-87d4-7b30b6488f16.png"/>
 
+a in-memory index scheme for 'crossword-style' dictionary lookups, like `"4th-letter is 'O' and 5th is 'G'"`
+
+uses [bitsets](https://alexharri.com/blog/bit-sets) for fast/optimized lookup. Stores the strings only once.
+
 ```
 import crossbit from 'crossbit'
 ```
+
+## See Also
+
+- [wildcard-tree](https://github.com/eouw0o83hf/wildcard-tree) - by Nathan Landis
+- [FastBitSet](https://github.com/lemire/FastBitSet.js) - by Daniel Lemire
+
+Thank you to Alex Harri for his glorious [blog post](https://alexharri.com/blog/bit-sets) on this.
