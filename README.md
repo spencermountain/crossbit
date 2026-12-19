@@ -68,10 +68,6 @@ bit.json()
 `json()` returns plain arrays so it can be serialized. The raw `Uint32Array`s are available on `bit.letters` and `bit.lengths`, and `bit.bits(letters, length)` returns the ANDed `Uint32Array` for a query (or `null`), if you want to compose your own.
 
 <br/>
-<a href="javascript:void(0);">
-  <img width="400" height="8" alt="image" src="https://github.com/user-attachments/assets/639e7150-fd1c-4358-a5f2-8d1499631a6a" />
-</a>
-<br/>
 
 ## API
 
@@ -92,7 +88,11 @@ crossbit(words, {
 ```
 
 <br/>
-<br/>
+<div align="center"> 
+  <a href="javascript:void(0);">
+    <img width="400" height="8" alt="image" src="https://github.com/user-attachments/assets/639e7150-fd1c-4358-a5f2-8d1499631a6a" />
+  </a>
+</div>
 
 ## See Also
 
@@ -100,3 +100,8 @@ crossbit(words, {
 - [FastBitSet](https://github.com/lemire/FastBitSet.js) - by Daniel Lemire
 
 Thank you to Alex Harri for his glorious [blog post](https://alexharri.com/blog/bit-sets) on this.
+
+<br/>
+<br/>
+
+MIT PRs welcome
