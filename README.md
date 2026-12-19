@@ -8,7 +8,9 @@
       <a href="https://github.com/spencermountain">Spencer Kelly</a>
     </sub>
   </div>
-  <img height="25px" src="https://user-images.githubusercontent.com/399657/68221824-09809d80-ffb8-11e9-9ef0-6ed3574b0ce8.png"/>
+  <a href="javascript:void(0);">
+    <img width="400" height="8" alt="image" src="https://github.com/user-attachments/assets/639e7150-fd1c-4358-a5f2-8d1499631a6a" />
+  </a>
 </div>
 <!--2nd row-->
 <div align="center">
@@ -22,8 +24,9 @@
   </div>
 </div>
 <!-- spacer -->
-<img height="20px" src="https://user-images.githubusercontent.com/399657/68221862-17ceb980-ffb8-11e9-87d4-7b30b6488f16.png"/>
-
+<a href="javascript:void(0);">
+  <img height="20px" src="https://user-images.githubusercontent.com/399657/68221862-17ceb980-ffb8-11e9-87d4-7b30b6488f16.png"/>
+</a>
 a in-memory index scheme for 'crossword-style' dictionary lookups, like `"4th-letter is 'O' and 5th is 'G'"`
 
 uses [bitsets](https://alexharri.com/blog/bit-sets) for fast/optimized lookup. Stores the strings only once.
@@ -70,7 +73,13 @@ bit.json()
 
 `json()` returns plain arrays so it can be serialized. The raw `Uint32Array`s are available on `bit.letters` and `bit.lengths`, and `bit.bits(letters, length)` returns the ANDed `Uint32Array` for a query (or `null`), if you want to compose your own.
 
-### API
+<br/>
+<a href="javascript:void(0);">
+  <img width="400" height="8" alt="image" src="https://github.com/user-attachments/assets/639e7150-fd1c-4358-a5f2-8d1499631a6a" />
+</a>
+<br/>
+
+## API
 
 - `crossbit(words, options)` - factory, returns a `Crossbit` instance
 - `bit.matchFrom(pattern)` - words matching a wildcard pattern of exact length
@@ -84,9 +93,12 @@ bit.json()
 ```js
 crossbit(words, {
   caseSensitive: false, // index + match in lowercase (default)
-  wildcard: '.'         // the any-one-letter character for matchFrom()
+  wildcard: '.' // the any-one-letter character for matchFrom()
 })
 ```
+
+<br/>
+<br/>
 
 ## See Also
 
