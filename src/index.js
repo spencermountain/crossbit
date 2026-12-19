@@ -1,8 +1,11 @@
 import { version } from './_version.js'
+import Crossbit from './Crossbit.js'
 
-const cruciverb = function (words = []) {
-  return words
+// factory
+const crossbit = function (words = [], opts = {}) {
+  return new Crossbit(words, opts)
 }
-cruciverb.version = version
+crossbit.version = version
+crossbit.Crossbit = Crossbit
 
-export default cruciverb
+export default crossbit

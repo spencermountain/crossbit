@@ -8,6 +8,7 @@
   "scripts": {
     "build": "node ./scripts/version.js && rollup -c --silent",
     "test": "tape \"tests/*.test.js\" | tap-dancer",
+    "testb": "TESTENV=prod tape \"tests/*.test.js\" | tap-dancer",
     "watch": "node --watch scratch.js",
     "lint": "eslint ."
   },
@@ -39,6 +40,7 @@
   },
   "dependencies": {},
   "devDependencies": {
+    "eslint-plugin-regexp": "^3.3.3",
     "@rollup/plugin-terser": "^1.1.0",
     "eslint": "10.17.0",
     "rollup": "^5.0.2",

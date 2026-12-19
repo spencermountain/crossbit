@@ -1,2 +1,5 @@
 import crossbit from './src/index.js'
-console.log(crossbit(['hello', 'world']))
+
+const bit = crossbit(['foo', 'bar', 'baz', 'bark'])
+console.log(bit.matchFrom('.ar.'))
+console.log(JSON.stringify(bit.json(), null, 2))
