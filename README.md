@@ -2,15 +2,15 @@
   <div><b>crossbit</b></div>
   <div>crossword-style word indexer</div>
   <div><code>npm install crossbit</code></div>
+  <a href="javascript:void(0);">
+    <img width="400" height="8" alt="image" src="https://github.com/user-attachments/assets/639e7150-fd1c-4358-a5f2-8d1499631a6a" />
+  </a>
   <div align="center">
     <sub>
       by
       <a href="https://github.com/spencermountain">Spencer Kelly</a>
     </sub>
   </div>
-  <a href="javascript:void(0);">
-    <img width="400" height="8" alt="image" src="https://github.com/user-attachments/assets/639e7150-fd1c-4358-a5f2-8d1499631a6a" />
-  </a>
 </div>
 <!--2nd row-->
 <div align="center">
