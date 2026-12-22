@@ -10,7 +10,9 @@
     "test": "tape \"tests/*.test.js\" | tap-dancer",
     "testb": "TESTENV=prod tape \"tests/*.test.js\" | tap-dancer",
     "watch": "node --watch scratch.js",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "floor:build": "node examples/floor/build.js",
+    "floor": "node examples/floor/floor.js"
   },
   "type": "module",
   "main": "./src/index.js",
@@ -45,7 +47,8 @@
     "eslint": "10.17.0",
     "rollup": "^5.0.2",
     "tap-dancer": "0.4.4",
-    "tape": "^5.11.0"
+    "tape": "^5.11.0",
+    "floornet": "link:../../floor/floornet"
   },
   "license": "MIT"
 }

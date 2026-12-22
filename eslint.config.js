@@ -69,5 +69,7 @@ export default [
       'regexp/prefer-range': 'off',
       curly: ['warn', 'all']
     }
-  }
+  },
+  // example scripts print to the terminal
+  { files: ['examples/**'], rules: { 'no-console': 'off' } }
 ]

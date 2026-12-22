@@ -17,6 +17,9 @@ importers:
       eslint-plugin-regexp:
         specifier: ^3.3.3
         version: 3.3.3(eslint@10.17.0)
+      floornet:
+        specifier: link:../../floor/floornet
+        version: link:../../floor/floornet
       rollup:
         specifier: ^5.0.2
         version: 5.0.2

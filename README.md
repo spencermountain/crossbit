@@ -87,6 +87,16 @@ crossbit(words, {
 })
 ```
 
+### Example
+
+[examples/floor](./examples/floor) indexes every word in [floornet](https://github.com/spencermountain/floornet) (wordnet) for crossword lookups:
+
+```sh
+pnpm floor:build   # pull + normalize ~126k words into examples/floor/words.txt
+pnpm floor ..r.    # acre, airy, aura, bard ...
+pnpm floor         # interactive shell, matches as you type
+```
+
 <br/>
 <div align="center"> 
   <a href="javascript:void(0);">
